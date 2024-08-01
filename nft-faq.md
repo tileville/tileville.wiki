@@ -1,4 +1,4 @@
-[
+```[
   {
     "question": "What is the utility of TileVille Builder NFTs?",
     "answer": "TileVille Builder NFTs provide various in-game benefits, including unique abilities, efficiency boosts, and specialized skills that enhance your city-building experience. They also grant voting rights in the TileVille DAO, allowing you to influence the game's future development."
@@ -40,3 +40,4 @@
     "answer": "In-game rewards are automatically applied when you play with your Builder NFT. Additional rewards or airdrops for NFT holders will be announced through our official channels, with clear instructions on how to claim them."
   }
 ]
+```
