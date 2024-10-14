@@ -25,4 +25,15 @@ For simple animation like rotating just the windmill we will just need a static 
 
 
 
-2. Resource score rules
+2. Resource score rules: Easy to tackle 
+
+
+
+
+
+water based resources: pond, lake, waterfall
+Factories
+Farm
+Garden
+Night club
+Shopping center
